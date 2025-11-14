@@ -130,7 +130,7 @@ body, html {
 }
 
 .bottom-button {
-    background-color: #FF6600;
+    background-color: #0C2738;
     color: white;
     padding: 10px 15px;
     border-radius: 10px;
@@ -149,7 +149,7 @@ body, html {
 }
 
 .bottom-button:hover {
-    background-color: #FF6600;
+    background-color: #123B54;
 }
 
 /* Botón de agregar nuevo proyecto */
@@ -159,7 +159,7 @@ body, html {
 }
 
 .add-project-button {
-    background-color: #FF6600;
+    background-color: #0C2738;
     color: white;
     padding: 12px 20px;
     border: none;
@@ -170,7 +170,7 @@ body, html {
 }
 
 .add-project-button:hover {
-    background-color: #FF6600;
+    background-color: #123B54;
 }
 
 /* Ajustes responsivos para los botones */
@@ -218,7 +218,7 @@ body, html {
 }
 
 .dropdown-item:hover {
-    background-color: #FF6600;
+    background-color: #123B54;
     color: #fff;
 }
 
